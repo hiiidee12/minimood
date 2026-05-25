@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniMood</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MiniMood</h1>
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <div id="emoji-display" class="emoji-display">😊</div>
+    <p id="quote" class="quote">How are you feeling today?</p>
+
+    <div class="mood-options" id="mood-options">
+      <button class="mood-btn" data-mood="great" aria-label="Great">
+        <span class="mood-emoji">😄</span>
+        <span class="mood-label">Great</span>
+      </button>
+      <button class="mood-btn" data-mood="good" aria-label="Good">
+        <span class="mood-emoji">🙂</span>
+        <span class="mood-label">Good</span>
+      </button>
+      <button class="mood-btn" data-mood="okay" aria-label="Okay">
+        <span class="mood-emoji">😐</span>
+        <span class="mood-label">Okay</span>
+      </button>
+      <button class="mood-btn" data-mood="bad" aria-label="Bad">
+        <span class="mood-emoji">😔</span>
+        <span class="mood-label">Bad</span>
+      </button>
+      <button class="mood-btn" data-mood="awful" aria-label="Awful">
+        <span class="mood-emoji">😢</span>
+        <span class="mood-label">Awful</span>
+      </button>
+    </div>
+
+    <div class="history">
+      <div class="week-dots" id="week-dots"></div>
+    </div>
+
+    <div class="streak" id="streak-container">
+      <span id="streak-count">0</span> day streak 🔥
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
